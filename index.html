@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Js</title>
+</head>
+<body>
+  <script>
+    function toDays(day, month, year) {
+      return year * 360 + month * 30 + day;
+    }
+
+    let day1 = parseInt(prompt("أدخل يوم ميلاد الشخص الأول:"));
+    let month1 = parseInt(prompt("أدخل شهر ميلاد الشخص الأول:"));
+    let year1 = parseInt(prompt("أدخل سنة ميلاد الشخص الأول:"));
+
+    let day2 = parseInt(prompt("أدخل يوم ميلاد الشخص الثاني:"));
+    let month2 = parseInt(prompt("أدخل شهر ميلاد الشخص الثاني:"));
+    let year2 = parseInt(prompt("أدخل سنة ميلاد الشخص الثاني:"));
+
+    let totalDays1 = toDays(day1, month1, year1);
+    let totalDays2 = toDays(day2, month2, year2);
+
+    
+    if (totalDays1 < totalDays2) {
+      alert("الشخص الأول أكبر بالعمر");
+    } else if (totalDays1 > totalDays2) {
+      alert("الشخص الثاني أكبر بالعمر");
+    } else {
+      alert("العمرين متساويين");
+
+    }
+  </script>
+</body>
+</html>
